@@ -1,0 +1,8 @@
+{
+  "appId": "com.madaraff.fujiracer",
+  "appName": "Fuji Highway Racer",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
